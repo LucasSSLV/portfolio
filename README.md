@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Meu Portfólio
 
-## Getting Started
+Bem-vindo ao meu portfólio! Este projeto foi desenvolvido para apresentar meus projetos, habilidades e informações de contato de forma organizada e visualmente atraente.
 
-First, run the development server:
+## 🖥️ Tecnologias Utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Next.js**: Framework React para renderização do lado do servidor e construção de aplicações web modernas.
+- **React**: Biblioteca JavaScript para construção de interfaces de usuário.
+- **Tailwind CSS**: Framework CSS utilitário para estilização rápida e responsiva.
+- **Lucide Icons**: Biblioteca de ícones para adicionar elementos visuais ao projeto.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📂 Estrutura do Projeto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Abaixo está uma visão geral da estrutura de diretórios do projeto:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Funcionalidades
 
-## Learn More
+- **Página Inicial**: Apresentação geral do portfólio.
+- **Sobre Mim**: Informações sobre minha trajetória e interesses.
+- **Projetos**: Lista de projetos com links para visualização.
+- **Contato**: Informações de contato, como email, telefone e redes sociais.
+- **Navegação Dinâmica**: Links no cabeçalho que mudam dinamicamente com base na página atual.
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Prévia
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Página "Sobre Mim"
+![Sobre Mim](https://via.placeholder.com/800x400)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Página "Projetos"
+![Projetos](https://via.placeholder.com/800x400)
 
-## Deploy on Vercel
+### Página "Contato"
+![Contato](https://via.placeholder.com/800x400)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Como Executar o Projeto
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/meu-portfolio.git
+# Meu-Portf-lio
