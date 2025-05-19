@@ -9,9 +9,6 @@ Bem-vindo ao meu portfólio! Este projeto foi desenvolvido para apresentar meus 
 - **Tailwind CSS**: Framework CSS utilitário para estilização rápida e responsiva.
 - **Lucide Icons**: Biblioteca de ícones para adicionar elementos visuais ao projeto.
 
-## 📂 Estrutura do Projeto
-
-Abaixo está uma visão geral da estrutura de diretórios do projeto:
 
 ## 🚀 Funcionalidades
 
@@ -33,8 +30,9 @@ Abaixo está uma visão geral da estrutura de diretórios do projeto:
 ![Contato](https://via.placeholder.com/800x400)
 
 ## 🛠️ Como Executar o Projeto
-
+npm install
+npm run dev
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/meu-portfolio.git
-# Meu-Portf-lio
+   git clone https://github.com/LucaSaSi/Meu-Portfolio.git
+# Meu-Portfólio
