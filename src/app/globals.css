@@ -19,8 +19,21 @@
   }
 }
 
+@font-face {
+  font-family: "minhaFonte";
+  src: url("/public/font/From\ Cartoon\ Blocks.ttf") format("woff2"),
+    url("/public/font/From\ Cartoon\ Blocks.ttf") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url("/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: "minhaFonte", sans-serif;
 }
