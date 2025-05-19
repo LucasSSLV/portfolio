@@ -18,17 +18,6 @@ Bem-vindo ao meu portfólio! Este projeto foi desenvolvido para apresentar meus 
 - **Contato**: Informações de contato, como email, telefone e redes sociais.
 - **Navegação Dinâmica**: Links no cabeçalho que mudam dinamicamente com base na página atual.
 
-## 📸 Prévia
-
-### Página "Sobre Mim"
-![Sobre Mim](https://via.placeholder.com/800x400)
-
-### Página "Projetos"
-![Projetos](https://via.placeholder.com/800x400)
-
-### Página "Contato"
-![Contato](https://via.placeholder.com/800x400)
-
 ## 🛠️ Como Executar o Projeto
 npm install
 npm run dev
