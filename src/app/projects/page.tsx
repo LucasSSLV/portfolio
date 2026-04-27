@@ -13,9 +13,9 @@ const projects = [
         link: 'https://engenhonogueira.vercel.app/'
     },
     {
-        title: 'Avanti',
-        description: 'e-commerce Avanti',
-        link: 'https://yourperfilgit.netlify.app/'
+        title: 'Shermamn',
+        description: 'Salão de beleza feminino',
+        link: 'https://shermann.vercel.app/'
     }, {
         title: 'Seu perfil no github',
         description: 'Busque seu perfil no github',
